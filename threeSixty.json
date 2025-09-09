@@ -1,0 +1,24 @@
+{
+  "version": "3.35.21017.0",
+  "scenes": [
+    {
+      "title": "APS_M1_S1_Slide_16"
+    }
+  ],
+  "slides": [
+    {
+      "id": "5lV6T4u5irw",
+      "title": "APS_M1_S1_Slide_16",
+      "scene_index": "1.1"
+    }
+  ],
+  "player": {
+    "name": "classic",
+    "width": 780,
+    "height": 650
+  },
+  "stage": {
+    "width": 760,
+    "height": 630
+  }
+}
